@@ -23,11 +23,11 @@ def train(args):
 
     rng = np.random.default_rng(args.seed)
 
-    # Create a separate folder for each experiment
+    # Create a folder for each experiment
     output = Path("results") / f"{args.name}_seed{args.seed}"
     output.mkdir(parents=True, exist_ok=False)
 
-    # Save the experiment settings
+    # Save experiment settings
     with open(output / "config.json", "w") as file:
         json.dump(vars(args), file, indent=4)
 
@@ -104,7 +104,6 @@ def train(args):
 
                 boundary = terminal or truncated
 
-                # Same reward function as the smoke test
                 reward = lines - int(terminal)
                 total_reward += reward
 

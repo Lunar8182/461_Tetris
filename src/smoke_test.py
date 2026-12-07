@@ -9,7 +9,7 @@ from src.dqn_agent import DQNAgent
 
 
 def main():
-    # Limit CPU threads for this small local test
+    # Limit CPU threads for small local test
     torch.set_num_threads(1)
 
     # Initialize environment and agent

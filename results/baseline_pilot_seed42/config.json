@@ -1,0 +1,15 @@
+{
+    "name": "baseline_pilot",
+    "dataset": "data/pilot_dataset.csv",
+    "epochs": 3,
+    "seed": 42,
+    "data_seed": 42,
+    "total_rows": 1000,
+    "training_rows": 703,
+    "held_out_rows": 297,
+    "training_episodes": 5,
+    "held_out_episodes": 2,
+    "final_loss": 1.4856591303795053,
+    "training_seconds": 4.583931400004076,
+    "total_seconds": 7.0637058000138495
+}

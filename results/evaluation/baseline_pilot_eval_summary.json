@@ -1,0 +1,19 @@
+{
+    "model": "baseline_pilot_eval",
+    "model_type": "baseline",
+    "checkpoint": "results/baseline_pilot_seed42/baseline.pt",
+    "games": 10,
+    "start_seed": 100000,
+    "max_steps": 1000,
+    "mean_lines": 75.1,
+    "median_lines": 59.0,
+    "std_lines": 37.18258254135186,
+    "variance_lines": 1382.5444444444445,
+    "min_lines": 41,
+    "max_lines": 144,
+    "mean_pieces": 228.3,
+    "std_pieces": 92.97556429275143,
+    "mean_reward": 74.1,
+    "truncated_games": 0,
+    "evaluation_seconds": 14.46666369997547
+}
