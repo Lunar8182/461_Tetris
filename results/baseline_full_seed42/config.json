@@ -1,0 +1,15 @@
+{
+    "name": "baseline_full",
+    "dataset": "data/tetris_dataset.csv",
+    "epochs": 10,
+    "seed": 42,
+    "data_seed": 42,
+    "total_rows": 25000,
+    "training_rows": 20174,
+    "held_out_rows": 4826,
+    "training_episodes": 160,
+    "held_out_episodes": 41,
+    "final_loss": 1.2306563203401335,
+    "training_seconds": 196.6582911000005,
+    "total_seconds": 260.9434350000229
+}

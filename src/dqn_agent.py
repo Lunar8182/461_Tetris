@@ -56,13 +56,14 @@ class RainbowNetwork(nn.Module):
 
 class DQNAgent:
     def __init__(self, gamma=0.99, capacity=50000, batch_size=32, learning_rate=0.001,
-                 target_interval=250, n_steps=3, v_min=-10, v_max=400, seed=42):
+                 target_interval=250, n_steps=3, v_min=-10, v_max=400, seed=42, device="cpu"):
         torch.manual_seed(seed)
-        self.online = RainbowNetwork()
-        self.target = RainbowNetwork()
+        self.device = torch.device(device)
+        self.online = RainbowNetwork().to(self.device)
+        self.target = RainbowNetwork().to(self.device)
         self.target.load_state_dict(self.online.state_dict())
         self.target.requires_grad_(False)
-        self.support = torch.linspace(v_min, v_max, 51)
+        self.support = torch.linspace(v_min, v_max, 51, device=self.device)
         self.optimizer = torch.optim.Adam(self.online.parameters(), lr=learning_rate)
         self.replay = ReplayBuffer(capacity, n_steps, gamma, seed=seed)
         self.batch_size = batch_size
@@ -76,7 +77,8 @@ class DQNAgent:
         self.online.train(training)
         if training:
             self.online.reset_noise()
-        values = self.online(candidate_tensor(candidates)) @ self.support
+        states = candidate_tensor(candidates).to(self.device)
+        values = self.online(states) @ self.support
         return candidates[int(values.argmax())]
 
     def remember(self, candidates, action_index, reward, next_candidates, done):
@@ -91,7 +93,7 @@ class DQNAgent:
             probabilities = torch.ones_like(self.support) / len(self.support)
             values = torch.full_like(self.support, reward)
         else:
-            states = torch.from_numpy(next_states)
+            states = torch.from_numpy(next_states).to(self.device)
             action = int((self.online(states) @ self.support).argmax())
             probabilities = self.target(states)[action]
             values = reward + discount * self.support
@@ -117,11 +119,13 @@ class DQNAgent:
         losses = []
         priorities = []
         for states, action, reward, next_states, done, discount in batch:
-            prediction = self.online(torch.from_numpy(states))[action].clamp_min(1e-8)
+            state_tensor = torch.from_numpy(states).to(self.device)
+            prediction = self.online(state_tensor)[action].clamp_min(1e-8)
             target = self._project(reward, discount, done, next_states)
             losses.append(-(target * prediction.log()).sum())
             priorities.append(float((target * (target.clamp_min(1e-8).log() - prediction.detach().log())).sum().clamp_min(0)))
-        loss = (torch.stack(losses) * torch.from_numpy(weights)).mean()
+        weight_tensor = torch.from_numpy(weights).to(self.device)
+        loss = (torch.stack(losses) * weight_tensor).mean()
         self.optimizer.zero_grad()
         loss.backward()
         nn.utils.clip_grad_norm_(self.online.parameters(), 10)
@@ -136,8 +140,8 @@ class DQNAgent:
         torch.save({'model': self.online.state_dict(), 'support': self.support}, path)
 
     def load(self, path):
-        checkpoint = torch.load(path, map_location='cpu', weights_only=True)
+        checkpoint = torch.load(path, map_location=self.device, weights_only=True)
         self.online.load_state_dict(checkpoint['model'])
         self.target.load_state_dict(checkpoint['model'])
-        self.support = checkpoint['support']
+        self.support = checkpoint["support"].to(self.device)
         self.online.eval()

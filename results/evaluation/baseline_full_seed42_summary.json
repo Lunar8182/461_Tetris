@@ -1,0 +1,19 @@
+{
+    "model": "baseline_full_seed42",
+    "model_type": "baseline",
+    "checkpoint": "results/baseline_full_seed42/baseline.pt",
+    "games": 30,
+    "start_seed": 200000,
+    "max_steps": 1000,
+    "mean_lines": 103.46666666666667,
+    "median_lines": 97.0,
+    "std_lines": 63.38646289359361,
+    "variance_lines": 4017.8436781609194,
+    "min_lines": 9,
+    "max_lines": 298,
+    "mean_pieces": 301.0,
+    "std_pieces": 158.46613910037473,
+    "mean_reward": 102.46666666666667,
+    "truncated_games": 0,
+    "evaluation_seconds": 54.847042999987025
+}

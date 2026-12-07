@@ -37,8 +37,17 @@ def train(args):
     agent = DQNAgent(
         seed=args.seed,
         gamma=args.gamma,
-        capacity=args.capacity
+        capacity=args.capacity,
+        device=args.device
     )
+
+    print(f"Training device: {agent.device}", flush=True)
+
+    if agent.device.type == "cuda":
+        print(
+            f"GPU: {torch.cuda.get_device_name(agent.device)}",
+            flush=True
+        )
 
     start = perf_counter()
     total_steps = 0
@@ -182,8 +191,12 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--gamma", type=float, default=0.99)
     parser.add_argument("--capacity", type=int, default=50000)
+    parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
 
     args = parser.parse_args()
+
+    if args.device == "cuda" and not torch.cuda.is_available():
+        parser.error("CUDA was requested but is not available.")
 
     if args.steps < 1:
         parser.error("--steps must be positive")
