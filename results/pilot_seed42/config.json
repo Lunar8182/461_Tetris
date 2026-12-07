@@ -1,0 +1,7 @@
+{
+    "name": "pilot",
+    "steps": 1000,
+    "seed": 42,
+    "gamma": 0.99,
+    "capacity": 50000
+}

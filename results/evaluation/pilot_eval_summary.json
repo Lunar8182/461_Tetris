@@ -1,0 +1,19 @@
+{
+    "model": "pilot_eval",
+    "model_type": "rainbow",
+    "checkpoint": "results/pilot_seed42/rainbow.pt",
+    "games": 10,
+    "start_seed": 100000,
+    "max_steps": 1000,
+    "mean_lines": 10.0,
+    "median_lines": 10.0,
+    "std_lines": 5.754225500544023,
+    "variance_lines": 33.111111111111114,
+    "min_lines": 3,
+    "max_lines": 22,
+    "mean_pieces": 61.8,
+    "std_pieces": 14.733182502998687,
+    "mean_reward": 9.0,
+    "truncated_games": 0,
+    "evaluation_seconds": 3.955605299997842
+}
