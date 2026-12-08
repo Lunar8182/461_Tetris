@@ -49,6 +49,15 @@ def train(args):
             flush=True
         )
 
+    def save_snapshot(path):
+        temporary = path.with_suffix('.tmp')
+        agent.save(str(temporary))
+        temporary.replace(path)
+
+    if args.checkpoint_every:
+        checkpoint_dir = output / "checkpoints"
+        checkpoint_dir.mkdir()
+
     start = perf_counter()
     total_steps = 0
     episode = 0
@@ -129,6 +138,12 @@ def train(args):
                 if loss is not None:
                     losses.append(float(loss))
 
+                if (args.checkpoint_every and
+                        total_steps % args.checkpoint_every == 0):
+                    snapshot = checkpoint_dir / f"step_{total_steps:07d}.pt"
+                    save_snapshot(snapshot)
+                    print(f"Checkpoint saved: {snapshot}", flush=True)
+
                 if total_steps % 250 == 0:
                     print(
                         f"Progress: {total_steps}/{args.steps} moves",
@@ -173,7 +188,7 @@ def train(args):
 
     # Save trained model
     model_path = output / "rainbow.pt"
-    agent.save(str(model_path))
+    save_snapshot(model_path)
 
     print("\n--- Experiment Complete ---")
     print(f"Experiment: {args.name}")
@@ -193,7 +208,13 @@ def main():
     parser.add_argument("--capacity", type=int, default=50000)
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
 
+    parser.add_argument("--checkpoint-every", type=int, default=10000,
+                        help="Save inference weights every N moves (0 disables).")
+
     args = parser.parse_args()
+
+    if args.checkpoint_every < 0:
+        parser.error("--checkpoint-every must be nonnegative")
 
     if args.device == "cuda" and not torch.cuda.is_available():
         parser.error("CUDA was requested but is not available.")
