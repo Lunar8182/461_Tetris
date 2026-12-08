@@ -1,0 +1,19 @@
+{
+    "model": "small_memory_cpu_seed42",
+    "model_type": "rainbow",
+    "checkpoint": "results/small_memory_cpu_seed42/rainbow.pt",
+    "games": 30,
+    "start_seed": 200000,
+    "max_steps": 1000,
+    "mean_lines": 203.5,
+    "median_lines": 169.5,
+    "std_lines": 117.60241318190242,
+    "variance_lines": 13830.327586206897,
+    "min_lines": 38,
+    "max_lines": 396,
+    "mean_pieces": 543.5,
+    "std_pieces": 289.0321244524858,
+    "mean_reward": 202.66666666666666,
+    "truncated_games": 5,
+    "evaluation_seconds": 92.72429361799732
+}

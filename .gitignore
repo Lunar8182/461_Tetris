@@ -27,3 +27,17 @@ data/*.parquet
 *.log
 wandb/
 runs/
+
+/rainbow_results.tar.gz
+
+/results/checkpoint_test_seed*/
+/results/device_cpu_test_seed*/
+/results/server_checkpoint_test_seed*/
+/results/gpu_test_seed*/
+/results/evaluation/checkpoint_test_eval*
+/results/evaluation/server_checkpoint_test_eval*
+/results/evaluation/gpu_test_eval*
+
+/results/figures/pilot/
+
+.~lock.*#

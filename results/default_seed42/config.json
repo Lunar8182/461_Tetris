@@ -1,0 +1,9 @@
+{
+    "name": "default",
+    "steps": 25000,
+    "seed": 42,
+    "gamma": 0.99,
+    "capacity": 50000,
+    "device": "cuda",
+    "checkpoint_every": 5000
+}

@@ -1,0 +1,11 @@
+model,game,seed,lines_cleared,pieces_placed,reward,truncated,elapsed_seconds
+baseline_pilot_eval,1,100000,47,159,46,False,1.0236518000019714
+baseline_pilot_eval,2,100001,57,182,56,False,1.0483626000059303
+baseline_pilot_eval,3,100002,65,204,64,False,1.2598301999969408
+baseline_pilot_eval,4,100003,144,401,143,False,2.4096001000143588
+baseline_pilot_eval,5,100004,56,181,55,False,1.1099029000033624
+baseline_pilot_eval,6,100005,103,298,102,False,1.8315543000062462
+baseline_pilot_eval,7,100006,46,157,45,False,0.939233700017212
+baseline_pilot_eval,8,100007,61,190,60,False,1.3438205999846105
+baseline_pilot_eval,9,100008,131,368,130,False,2.551424000004772
+baseline_pilot_eval,10,100009,41,143,40,False,0.9362202000047546

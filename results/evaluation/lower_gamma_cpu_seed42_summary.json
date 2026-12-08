@@ -1,0 +1,19 @@
+{
+    "model": "lower_gamma_cpu_seed42",
+    "model_type": "rainbow",
+    "checkpoint": "results/lower_gamma_cpu_seed42/rainbow.pt",
+    "games": 30,
+    "start_seed": 200000,
+    "max_steps": 1000,
+    "mean_lines": 286.53333333333336,
+    "median_lines": 369.0,
+    "std_lines": 134.85464290354884,
+    "variance_lines": 18185.774712643677,
+    "min_lines": 39,
+    "max_lines": 399,
+    "mean_pieces": 741.9666666666667,
+    "std_pieces": 325.0789276397384,
+    "mean_reward": 286.03333333333336,
+    "truncated_games": 15,
+    "evaluation_seconds": 127.45534356916323
+}

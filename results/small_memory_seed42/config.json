@@ -1,0 +1,9 @@
+{
+    "name": "small_memory",
+    "steps": 25000,
+    "seed": 42,
+    "gamma": 0.99,
+    "capacity": 1000,
+    "device": "cuda",
+    "checkpoint_every": 5000
+}

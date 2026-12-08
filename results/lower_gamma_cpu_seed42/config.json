@@ -1,0 +1,9 @@
+{
+    "name": "lower_gamma_cpu",
+    "steps": 25000,
+    "seed": 42,
+    "gamma": 0.95,
+    "capacity": 50000,
+    "device": "cpu",
+    "checkpoint_every": 5000
+}

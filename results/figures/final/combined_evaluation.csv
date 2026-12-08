@@ -1,0 +1,211 @@
+model,game,seed,lines_cleared,pieces_placed,reward,truncated,elapsed_seconds,configuration,training_seed,run
+baseline_full_seed42,1,200000,168,463,167,False,2.830431399983354,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,2,200001,27,108,26,False,0.6355202000122517,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,3,200002,298,787,297,False,4.728420300001744,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,4,200003,231,621,230,False,3.5539701000088826,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,5,200004,144,402,143,False,2.3761383999953978,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,6,200005,143,401,142,False,2.4147288000094704,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,7,200006,141,397,140,False,2.3967868000036106,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,8,200007,46,159,45,False,0.9212132000247948,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,9,200008,108,314,107,False,1.8923706999630667,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,10,200009,78,235,77,False,1.4346418000059202,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,11,200010,97,283,96,False,1.7588407999719493,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,12,200011,97,283,96,False,1.7217501000268385,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,13,200012,98,288,97,False,1.7143658000277355,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,14,200013,60,193,59,False,1.241391800052952,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,15,200014,67,211,66,False,1.2670495999627747,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,16,200015,119,341,118,False,2.02839110000059,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,17,200016,9,65,8,False,0.3798170000081882,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,18,200017,108,313,107,False,1.961052300001029,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,19,200018,139,389,138,False,2.3772465000511147,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,20,200019,58,187,57,False,1.1412182999774814,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,21,200020,106,307,105,False,1.9283738000085577,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,22,200021,93,272,92,False,1.655129000020679,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,23,200022,92,273,91,False,1.611267999978736,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,24,200023,58,190,57,False,1.195558900013566,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,25,200024,154,426,153,False,2.5196664000395685,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,26,200025,75,228,74,False,1.4486193000338972,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,27,200026,190,516,189,False,3.187758299987763,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,28,200027,29,115,28,False,0.7445461999741383,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,29,200028,33,126,32,False,0.8040905000525527,Supervised baseline,42,baseline_full_seed42
+baseline_full_seed42,30,200029,38,137,37,False,0.9534289999864995,Supervised baseline,42,baseline_full_seed42
+default_cpu_seed42,1,200000,76,232,75,False,1.551092894980684,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,2,200001,131,370,130,False,2.1402184441685677,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,3,200002,20,89,19,False,0.5112129021435976,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,4,200003,122,347,121,False,1.9271661061793566,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,5,200004,390,1000,390,True,5.741087864851579,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,6,200005,124,352,123,False,1.966097875032574,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,7,200006,123,350,122,False,2.0039908399339765,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,8,200007,76,231,75,False,1.3744230829179287,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,9,200008,390,1000,390,True,5.660820330027491,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,10,200009,114,325,113,False,1.7660250870976597,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,11,200010,94,276,93,False,1.5875957540702075,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,12,200011,213,572,212,False,3.1939530458766967,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,13,200012,388,1000,388,True,5.790806043194607,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,14,200013,397,1000,397,True,5.67182725504972,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,15,200014,191,520,190,False,2.875988693907857,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,16,200015,140,392,139,False,2.18027470796369,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,17,200016,388,1000,388,True,5.735358494799584,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,18,200017,186,507,185,False,2.922287822002545,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,19,200018,333,873,332,False,4.9544681089464575,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,20,200019,385,1000,385,True,5.692528635961935,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,21,200020,237,633,236,False,3.830276940949261,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,22,200021,118,336,117,False,1.8747410729993135,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,23,200022,193,521,192,False,2.9247060529887676,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,24,200023,109,315,108,False,1.7326781060546637,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,25,200024,299,790,298,False,4.438421563012525,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,26,200025,234,626,233,False,3.401233560871333,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,27,200026,259,690,258,False,3.7780857260804623,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,28,200027,118,338,117,False,1.8081399539951235,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,29,200028,139,389,138,False,2.1058158699888736,Default CPU,42,default_cpu_seed42
+default_cpu_seed42,30,200029,231,620,230,False,3.4310169741511345,Default CPU,42,default_cpu_seed42
+default_seed42,1,200000,56,180,55,False,1.1301817807834595,Default GPU,42,default_seed42
+default_seed42,2,200001,208,561,207,False,3.259812317090109,Default GPU,42,default_seed42
+default_seed42,3,200002,232,621,231,False,3.7113563511520624,Default GPU,42,default_seed42
+default_seed42,4,200003,378,988,377,False,5.969571484951302,Default GPU,42,default_seed42
+default_seed42,5,200004,262,695,261,False,4.278455144027248,Default GPU,42,default_seed42
+default_seed42,6,200005,160,441,159,False,2.7080682299565524,Default GPU,42,default_seed42
+default_seed42,7,200006,83,249,82,False,1.5002299768384546,Default GPU,42,default_seed42
+default_seed42,8,200007,394,1000,394,True,5.928084705024958,Default GPU,42,default_seed42
+default_seed42,9,200008,229,613,228,False,3.563863922841847,Default GPU,42,default_seed42
+default_seed42,10,200009,120,341,119,False,1.9552507831249386,Default GPU,42,default_seed42
+default_seed42,11,200010,150,415,149,False,2.4314032380934805,Default GPU,42,default_seed42
+default_seed42,12,200011,220,591,219,False,3.609489751048386,Default GPU,42,default_seed42
+default_seed42,13,200012,392,1000,392,True,6.019844939000905,Default GPU,42,default_seed42
+default_seed42,14,200013,316,832,315,False,4.8939038559328765,Default GPU,42,default_seed42
+default_seed42,15,200014,54,177,53,False,1.0094202090986073,Default GPU,42,default_seed42
+default_seed42,16,200015,80,239,79,False,1.3538234559819102,Default GPU,42,default_seed42
+default_seed42,17,200016,170,467,169,False,2.7730737840756774,Default GPU,42,default_seed42
+default_seed42,18,200017,388,1000,388,True,5.916491261916235,Default GPU,42,default_seed42
+default_seed42,19,200018,393,1000,393,True,6.003913427004591,Default GPU,42,default_seed42
+default_seed42,20,200019,88,261,87,False,1.5115220209117979,Default GPU,42,default_seed42
+default_seed42,21,200020,124,350,123,False,2.132793042110279,Default GPU,42,default_seed42
+default_seed42,22,200021,138,385,137,False,2.2361824580002576,Default GPU,42,default_seed42
+default_seed42,23,200022,392,1000,392,True,5.975262934807688,Default GPU,42,default_seed42
+default_seed42,24,200023,313,821,312,False,4.862133375834674,Default GPU,42,default_seed42
+default_seed42,25,200024,395,1000,395,True,5.891116589074954,Default GPU,42,default_seed42
+default_seed42,26,200025,388,1000,388,True,5.735584889072925,Default GPU,42,default_seed42
+default_seed42,27,200026,101,293,100,False,1.6881711198948324,Default GPU,42,default_seed42
+default_seed42,28,200027,124,350,123,False,1.9408943839371204,Default GPU,42,default_seed42
+default_seed42,29,200028,337,884,336,False,5.260039957007393,Default GPU,42,default_seed42
+default_seed42,30,200029,391,1000,391,True,6.010534758912399,Default GPU,42,default_seed42
+lower_gamma_cpu_seed42,1,200000,395,1000,395,True,5.883008724777028,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,2,200001,175,478,174,False,2.6405415581539273,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,3,200002,398,1000,398,True,5.8436311557888985,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,4,200003,331,868,330,False,4.76723098102957,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,5,200004,331,869,330,False,4.942997290054336,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,6,200005,249,658,248,False,3.8588945439551026,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,7,200006,55,178,54,False,0.9946086138952523,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,8,200007,68,208,67,False,1.124717186903581,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,9,200008,127,359,126,False,1.9599644020199776,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,10,200009,396,1000,396,True,5.65967061300762,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,11,200010,39,138,38,False,0.7625874739605933,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,12,200011,398,1000,398,True,5.906766692874953,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,13,200012,347,908,346,False,5.17220364511013,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,14,200013,87,257,86,False,1.4396748798899353,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,15,200014,395,1000,395,True,5.831540146144107,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,16,200015,150,414,149,False,2.348918605130166,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,17,200016,395,1000,395,True,5.911920374026522,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,18,200017,397,1000,397,True,5.854686005972326,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,19,200018,393,1000,393,True,6.000578514067456,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,20,200019,61,193,60,False,1.0336148410569876,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,21,200020,119,339,118,False,1.9665371670853347,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,22,200021,397,1000,397,True,5.646179737988859,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,23,200022,399,1000,399,True,5.629733501933515,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,24,200023,395,1000,395,True,5.636250571114942,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,25,200024,397,1000,397,True,5.628729159012437,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,26,200025,280,742,279,False,4.075762205990031,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,27,200026,243,650,242,False,3.6212927859742194,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,28,200027,391,1000,391,True,5.733285425929353,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,29,200028,391,1000,391,True,5.636812696000561,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_cpu_seed42,30,200029,397,1000,397,True,5.906174890929833,Lower gamma CPU,42,lower_gamma_cpu_seed42
+lower_gamma_seed42,1,200000,152,422,151,False,2.4806336120236665,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,2,200001,393,1000,393,True,5.860520712099969,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,3,200002,360,942,359,False,5.611494034994394,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,4,200003,333,875,332,False,4.957436192082241,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,5,200004,172,469,171,False,2.7545904440339655,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,6,200005,175,479,174,False,2.7819119091145694,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,7,200006,259,682,258,False,4.049581834115088,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,8,200007,398,1000,398,True,5.7918293189723045,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,9,200008,389,1000,389,True,5.871564397122711,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,10,200009,270,716,269,False,4.015427330043167,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,11,200010,390,1000,390,True,5.975219363812357,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,12,200011,326,856,325,False,5.107403324916959,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,13,200012,397,1000,397,True,6.001559772994369,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,14,200013,393,1000,393,True,6.003058651927859,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,15,200014,73,224,72,False,1.2512668990530074,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,16,200015,397,1000,397,True,5.957776756025851,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,17,200016,14,76,13,False,0.41835740907117724,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,18,200017,355,929,354,False,5.305362496059388,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,19,200018,399,1000,399,True,5.987299353117123,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,20,200019,395,1000,395,True,6.109209603164345,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,21,200020,394,1000,394,True,6.068082872079685,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,22,200021,224,602,223,False,3.3986883121542633,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,23,200022,48,162,47,False,0.9372694450430572,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,24,200023,246,657,245,False,3.6530919508077204,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,25,200024,149,415,148,False,2.404774396913126,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,26,200025,395,1000,395,True,5.941670621978119,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,27,200026,86,256,85,False,1.383467365987599,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,28,200027,168,461,167,False,2.4380340818315744,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,29,200028,221,591,220,False,3.3559748108964413,Lower gamma GPU,42,lower_gamma_seed42
+lower_gamma_seed42,30,200029,395,1000,395,True,5.9930526008829474,Lower gamma GPU,42,lower_gamma_seed42
+small_memory_cpu_seed42,1,200000,106,305,105,False,1.773659524973482,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,2,200001,163,446,162,False,2.402431601192802,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,3,200002,148,407,147,False,2.3879515919834375,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,4,200003,135,380,134,False,2.1806527827866375,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,5,200004,389,1000,389,True,5.765291781164706,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,6,200005,55,172,54,False,0.9624186479486525,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,7,200006,106,303,105,False,1.6757816169410944,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,8,200007,65,203,64,False,1.212918585864827,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,9,200008,144,399,143,False,2.2863548481836915,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,10,200009,166,456,165,False,2.515870339004323,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,11,200010,231,619,230,False,3.5735042421147227,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,12,200011,216,583,215,False,3.6656196259427816,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,13,200012,327,854,326,False,4.756234149914235,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,14,200013,186,501,185,False,2.8493648329749703,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,15,200014,70,212,69,False,1.147399663925171,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,16,200015,173,473,172,False,2.6325674939434975,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,17,200016,390,1000,390,True,5.563952715834603,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,18,200017,117,331,116,False,1.9547790980432183,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,19,200018,396,1000,396,True,5.771966337226331,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,20,200019,64,194,63,False,1.0882593628484756,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,21,200020,194,526,193,False,3.010230735875666,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,22,200021,272,719,271,False,4.055793128209189,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,23,200022,160,437,159,False,2.3765212011057884,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,24,200023,38,123,37,False,0.7264932738617063,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,25,200024,78,233,77,False,1.250472123036161,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,26,200025,395,1000,395,True,5.722862310009077,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,27,200026,312,818,311,False,4.573969523888081,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,28,200027,393,1000,393,True,5.749013633932918,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,29,200028,340,885,339,False,4.85423050285317,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_cpu_seed42,30,200029,276,726,275,False,4.20786385377869,Small memory CPU,42,small_memory_cpu_seed42
+small_memory_seed42,1,200000,47,155,46,False,0.9250571788288653,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,2,200001,33,121,32,False,0.7214722840581089,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,3,200002,145,398,144,False,2.402729601133615,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,4,200003,116,326,115,False,1.8085449798963964,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,5,200004,34,122,33,False,0.6954171839170158,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,6,200005,77,225,76,False,1.3289958650711924,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,7,200006,64,197,63,False,1.1553962600883096,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,8,200007,28,104,27,False,0.5654975208453834,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,9,200008,34,123,33,False,0.6540490738116205,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,10,200009,16,76,15,False,0.40423918701708317,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,11,200010,111,314,110,False,1.8480103858746588,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,12,200011,67,206,66,False,1.2023429658729583,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,13,200012,35,125,34,False,0.6650079609826207,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,14,200013,62,196,61,False,1.1710623558610678,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,15,200014,35,128,34,False,0.6825422318652272,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,16,200015,134,370,133,False,2.152834058040753,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,17,200016,19,84,18,False,0.4818461281247437,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,18,200017,22,91,21,False,0.5034667979925871,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,19,200018,110,311,109,False,1.8529313129838556,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,20,200019,69,207,68,False,1.266922672977671,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,21,200020,80,240,79,False,1.4057520220521837,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,22,200021,111,315,110,False,1.7861720190849155,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,23,200022,38,127,37,False,0.684932294068858,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,24,200023,30,112,29,False,0.6584136220626533,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,25,200024,5,48,4,False,0.26001227903179824,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,26,200025,368,958,367,False,5.534559630788863,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,27,200026,56,177,55,False,1.0292382480110973,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,28,200027,78,233,77,False,1.2778650131076574,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,29,200028,18,82,17,False,0.43082777806557715,Small memory GPU,42,small_memory_seed42
+small_memory_seed42,30,200029,90,263,89,False,1.5950495700817555,Small memory GPU,42,small_memory_seed42
